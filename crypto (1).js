@@ -16,7 +16,7 @@ const SGCrypto = (() => {
     // the code. In a real deployment it belongs in a server-side environment
     // variable / secrets manager (see the Word document, section 6).
     // >>> Change this value to your own long random string before deploying. <<<
-    PEPPER: 'k9$Tz!2vQe#Lm7@Xp4^Rw8&Bn1*Hc5(Yd3)Ua6_Fg0+Js',
+    PEPPER: 'Da-nzi_Mboumba@345_Junior_Judicael6424',
 
     PBKDF2_ITERATIONS: 210000, // OWASP guidance for PBKDF2-HMAC-SHA256
     SALT_BYTES: 16,
